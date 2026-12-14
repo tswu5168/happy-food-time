@@ -1,6 +1,16 @@
 // Auto-generated data file containing user's custom maps list (sanitized)
 const STORES_DATA = [
   {
+    "name": "高雄清真潮州牛雜餐廳",
+    "region": "高雄",
+    "cuisine": "台式",
+    "address": "802台灣高雄市苓雅區正義里建軍路13號",
+    "time": "",
+    "lat": "22.6282883",
+    "lon": "120.3421227",
+    "theme": "food"
+  },
+  {
     "name": "宮仔檸檬雞",
     "region": "台南",
     "cuisine": "台式",
@@ -12,12 +22,12 @@ const STORES_DATA = [
   },
   {
     "name": "辛園牛肉捲餅",
-    "region": "南投",
+    "region": "未知",
     "cuisine": "台式",
-    "address": "545台灣南投縣埔里鎮中山路二段159號",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "23.9683854",
-    "lon": "120.9713798",
+    "lat": "23.4857501",
+    "lon": "119.4996499",
     "theme": "food"
   },
   {
@@ -52,12 +62,12 @@ const STORES_DATA = [
   },
   {
     "name": "森山溫體牛肉湯",
-    "region": "台南",
+    "region": "未知",
     "cuisine": "台式",
-    "address": "722台灣臺南市佳里區建南里光復路153號",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "23.159013",
-    "lon": "120.1747156",
+    "lat": "23.0754874",
+    "lon": "120.2004307",
     "theme": "food"
   },
   {
@@ -456,12 +466,12 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "23.865525",
-    "lon": "120.8077622",
+    "lat": "22.8359981",
+    "lon": "120.3670345",
     "theme": "food"
   },
   {
-    "name": "秋香坊-關山平價餐廳|高CP小吃|在地推薦小吃|一夜乾|米麵疙瘩|關山美食",
+    "name": "秋香坊",
     "region": "台東",
     "cuisine": "台式",
     "address": "956台灣臺東縣關山鎮豐泉里大同路30號",
@@ -562,12 +572,12 @@ const STORES_DATA = [
   },
   {
     "name": "Xincheng Pan-Fried Buns",
-    "region": "花蓮",
+    "region": "未知",
     "cuisine": "台式",
-    "address": "971台灣花蓮縣新城鄉新城村博愛路48號",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.1280334",
-    "lon": "121.6501756",
+    "lat": "",
+    "lon": "",
     "theme": "food"
   },
   {
@@ -632,12 +642,12 @@ const STORES_DATA = [
   },
   {
     "name": "阿隆師の店",
-    "region": "未知",
+    "region": "彰化",
     "cuisine": "台式",
-    "address": "地址請至導航地圖查看",
+    "address": "528台灣彰化縣芳苑鄉博愛村北頭巷7號",
     "time": "",
-    "lat": "23.4558095",
-    "lon": "120.4023713",
+    "lat": "23.9662796",
+    "lon": "120.3405514",
     "theme": "food"
   },
   {
@@ -842,22 +852,22 @@ const STORES_DATA = [
   },
   {
     "name": "阿明豬心冬粉",
-    "region": "未知",
+    "region": "台南",
     "cuisine": "台式",
-    "address": "地址請至導航地圖查看",
+    "address": "700台灣臺南市中西區府前里保安路72號",
     "time": "",
-    "lat": "22.9933138",
-    "lon": "120.1946011",
+    "lat": "22.9904542",
+    "lon": "120.1961378",
     "theme": "food"
   },
   {
     "name": "阿國小吃店",
-    "region": "苗栗",
+    "region": "未知",
     "cuisine": "台式",
-    "address": "356台灣苗栗縣後龍鎮龍坑里156之68號",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.6027319",
-    "lon": "120.7805686",
+    "lat": "24.7910292",
+    "lon": "121.0992427",
     "theme": "food"
   },
   {
@@ -1112,12 +1122,12 @@ const STORES_DATA = [
   },
   {
     "name": "羅家古早麵",
-    "region": "新竹",
+    "region": "未知",
     "cuisine": "台式",
-    "address": "306台灣新竹縣關西鎮東安里中山東路49號",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.7895267",
-    "lon": "121.1826687",
+    "lat": "24.4678753",
+    "lon": "120.9087688",
     "theme": "food"
   },
   {
@@ -1166,8 +1176,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "23.9107486",
-    "lon": "120.8505585",
+    "lat": "",
+    "lon": "",
     "theme": "food"
   },
   {
@@ -1191,13 +1201,13 @@ const STORES_DATA = [
     "theme": "food"
   },
   {
-    "name": "A Yuan Mutton Soup",
-    "region": "未知",
+    "name": "阿源羊肉湯",
+    "region": "宜蘭",
     "cuisine": "台式",
-    "address": "121 Pasir Panjang Rd, #01-14, Singapore 118543",
+    "address": "261台灣宜蘭縣頭城鎮拔雅里吉祥路78號",
     "time": "",
-    "lat": "",
-    "lon": "",
+    "lat": "24.8567339",
+    "lon": "121.820901",
     "theme": "food"
   },
   {
@@ -1216,8 +1226,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.4450115",
-    "lon": "120.7587346",
+    "lat": "24.130197",
+    "lon": "120.603919",
     "theme": "food"
   },
   {
@@ -1296,8 +1306,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.9619729",
-    "lon": "121.3230314",
+    "lat": "",
+    "lon": "",
     "theme": "food"
   },
   {
@@ -1572,12 +1582,12 @@ const STORES_DATA = [
   },
   {
     "name": "幸福炒飯炒麵",
-    "region": "新竹",
+    "region": "未知",
     "cuisine": "台式",
-    "address": "310台灣新竹縣竹東鎮榮華里朝陽路57號",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.7425076",
-    "lon": "121.0860158",
+    "lat": "24.9634642",
+    "lon": "121.267994",
     "theme": "food"
   },
   {
@@ -1887,7 +1897,7 @@ const STORES_DATA = [
     "address": "地址請至導航地圖查看",
     "time": "",
     "lat": "24.7174469",
-    "lon": "121.7637854",
+    "lon": "121.7636677",
     "theme": "food"
   },
   {
@@ -2222,12 +2232,12 @@ const STORES_DATA = [
   },
   {
     "name": "金福記港式滷味、油雞",
-    "region": "台南",
+    "region": "未知",
     "cuisine": "台式",
-    "address": "710台灣臺南市永康區五王里中山南路282號",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "23.0139117",
-    "lon": "120.2350925",
+    "lat": "22.9939005",
+    "lon": "120.2312137",
     "theme": "food"
   },
   {
@@ -2276,8 +2286,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "269台灣宜蘭縣冬山鄉武淵村富農路二段276號",
     "time": "",
-    "lat": "24.6595351",
-    "lon": "121.7977997",
+    "lat": "24.6595608",
+    "lon": "121.7979029",
     "theme": "food"
   },
   {
@@ -2346,8 +2356,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.5623519",
-    "lon": "120.9849548",
+    "lat": "24.8647092",
+    "lon": "121.2115014",
     "theme": "food"
   },
   {
@@ -2382,12 +2392,12 @@ const STORES_DATA = [
   },
   {
     "name": "文化阿給",
-    "region": "未知",
+    "region": "新北",
     "cuisine": "台式",
-    "address": "地址請至導航地圖查看",
+    "address": "251台灣新北市淡水區草東里中正路138號",
     "time": "",
-    "lat": "25.1701864",
-    "lon": "121.4397816",
+    "lat": "25.1697419",
+    "lon": "121.441221",
     "theme": "food"
   },
   {
@@ -2446,8 +2456,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.0281667",
-    "lon": "120.8585376",
+    "lat": "23.5752728",
+    "lon": "120.4363499",
     "theme": "food"
   },
   {
@@ -2766,8 +2776,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "23.5377791",
-    "lon": "120.4248725",
+    "lat": "",
+    "lon": "",
     "theme": "food"
   },
   {
@@ -2792,12 +2802,12 @@ const STORES_DATA = [
   },
   {
     "name": "佳興冰菓店（熱食每周三公休；檸檬汁皆正常營業）",
-    "region": "未知",
+    "region": "花蓮",
     "cuisine": "台式",
-    "address": "地址請至導航地圖查看",
+    "address": "971台灣花蓮縣新城鄉新城村博愛路22號",
     "time": "",
-    "lat": "24.1264752",
-    "lon": "121.6517739",
+    "lat": "24.1265005",
+    "lon": "121.6517465",
     "theme": "food"
   },
   {
@@ -3002,12 +3012,12 @@ const STORES_DATA = [
   },
   {
     "name": "老阿伯現滷豆干",
-    "region": "未知",
+    "region": "桃園",
     "cuisine": "台式",
-    "address": "地址請至導航地圖查看",
+    "address": "335台灣桃園市大溪區興和里中正路37號",
     "time": "",
-    "lat": "24.8829226",
-    "lon": "121.2863418",
+    "lat": "24.8829454",
+    "lon": "121.2862657",
     "theme": "food"
   },
   {
@@ -3496,8 +3506,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.6714148",
-    "lon": "121.7929796",
+    "lat": "24.7157944",
+    "lon": "121.7620409",
     "theme": "food"
   },
   {
@@ -3994,10 +4004,10 @@ const STORES_DATA = [
     "name": "宮本武丼｜直火燒肉丼｜彰化中山店",
     "region": "彰化",
     "cuisine": "日式",
-    "address": "500台灣彰化縣彰化市南瑤里中山路一段561號",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.065802",
-    "lon": "120.5374469",
+    "lat": "24.0777688",
+    "lon": "120.5394447",
     "theme": "food"
   },
   {
@@ -4016,8 +4026,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.0825027",
-    "lon": "120.5412547",
+    "lat": "24.0831958",
+    "lon": "120.5410187",
     "theme": "food"
   },
   {
@@ -4166,8 +4176,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "25.0262145",
-    "lon": "121.5286245",
+    "lat": "25.0262862",
+    "lon": "121.4404078",
     "theme": "food"
   },
   {
@@ -4372,12 +4382,12 @@ const STORES_DATA = [
   },
   {
     "name": "淑惠麵店",
-    "region": "未知",
+    "region": "雲林",
     "cuisine": "台式",
-    "address": "地址請至導航地圖查看",
+    "address": "636台灣雲林縣臺西鄉海口村中山路422-1號",
     "time": "",
-    "lat": "23.3147179",
-    "lon": "120.2742214",
+    "lat": "23.7009449",
+    "lon": "120.1902694",
     "theme": "food"
   },
   {
@@ -4506,8 +4516,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "23.4795399",
-    "lon": "120.449966",
+    "lat": "23.4789653",
+    "lon": "120.4499347",
     "theme": "food"
   },
   {
@@ -4526,8 +4536,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.3503701",
-    "lon": "120.9527506",
+    "lat": "24.3825866",
+    "lon": "120.9667094",
     "theme": "food"
   },
   {
@@ -4732,12 +4742,12 @@ const STORES_DATA = [
   },
   {
     "name": "老等油飯 麵線糊",
-    "region": "未知",
+    "region": "雲林",
     "cuisine": "台式",
-    "address": "地址請至導航地圖查看",
+    "address": "651台灣雲林縣北港鎮東華里中秋路87號",
     "time": "",
-    "lat": "23.5709563",
-    "lon": "120.304436",
+    "lat": "23.5671784",
+    "lon": "120.3055422",
     "theme": "food"
   },
   {
@@ -4971,7 +4981,7 @@ const STORES_DATA = [
     "theme": "food"
   },
   {
-    "name": "黑豬師菜尾爌肉飯",
+    "name": "黑豬師彰化縣府店（2）",
     "region": "彰化",
     "cuisine": "台式",
     "address": "500台灣彰化縣彰化市華北里中山路二段406號",
@@ -4981,7 +4991,7 @@ const STORES_DATA = [
     "theme": "food"
   },
   {
-    "name": "輝煌牛肉",
+    "name": "輝煌牛肉湯",
     "region": "雲林",
     "cuisine": "台式",
     "address": "651台灣雲林縣北港鎮仁和里博愛路136之4號",
@@ -5021,7 +5031,7 @@ const STORES_DATA = [
     "theme": "food"
   },
   {
-    "name": "Railway Mountain Town Nostalgic Railway Bento Shop",
+    "name": "鐵道山城懷舊鐵路便當",
     "region": "嘉義",
     "cuisine": "台式",
     "address": "604台灣嘉義縣竹崎鄉中和村阿里山公路中和支線202號",
@@ -5031,7 +5041,7 @@ const STORES_DATA = [
     "theme": "food"
   },
   {
-    "name": "Old Melon N Chic",
+    "name": "老店瓜仔雞",
     "region": "宜蘭",
     "cuisine": "台式",
     "address": "260台灣宜蘭縣宜蘭市泰山里泰山路239之3號",
@@ -5051,9 +5061,9 @@ const STORES_DATA = [
     "theme": "food"
   },
   {
-    "name": "新興路無名虱目魚粥",
+    "name": "新興路無名虱目魚湯",
     "region": "台南",
-    "cuisine": "台式",
+    "cuisine": "海鮮",
     "address": "702台灣臺南市南區新興里新興路238號",
     "time": "",
     "lat": "22.9765592",
@@ -5061,7 +5071,7 @@ const STORES_DATA = [
     "theme": "food"
   },
   {
-    "name": "告春食彩小家日本料理（礁溪店）",
+    "name": "告春食彩小家日本料理",
     "region": "宜蘭",
     "cuisine": "台式",
     "address": "262台灣宜蘭縣礁溪鄉大忠村礁溪路四段73號",
@@ -5091,13 +5101,13 @@ const STORES_DATA = [
     "theme": "food"
   },
   {
-    "name": "丸二米粉",
+    "name": "丸二米粉 /竹山必吃 /竹山美食 /古早味",
     "region": "南投",
     "cuisine": "台式",
     "address": "557台灣南投縣竹山鎮竹山里下橫街58號",
     "time": "",
-    "lat": "23.7578644",
-    "lon": "120.6835588",
+    "lat": "",
+    "lon": "",
     "theme": "food"
   },
   {
@@ -5111,7 +5121,7 @@ const STORES_DATA = [
     "theme": "food"
   },
   {
-    "name": "斗南林松雪冰果室1958",
+    "name": "林松雪冰果室",
     "region": "雲林",
     "cuisine": "台式",
     "address": "630台灣雲林縣斗南鎮中天里中正路157號",
@@ -5121,7 +5131,7 @@ const STORES_DATA = [
     "theme": "food"
   },
   {
-    "name": "鹿野 大骨麵",
+    "name": "鹿野大骨麵",
     "region": "台東",
     "cuisine": "台式",
     "address": "955台灣臺東縣鹿野鄉鹿野村中華路二段283號",
@@ -5131,7 +5141,7 @@ const STORES_DATA = [
     "theme": "food"
   },
   {
-    "name": "一福味麵食館 東勢美食「當天才可電話預訂」（11:15）後打_會依現場狀況接聽",
+    "name": "一福味麵食館 東勢美食",
     "region": "台中",
     "cuisine": "台式",
     "address": "423台灣臺中市東勢區東安里中山路80號",
@@ -5141,23 +5151,23 @@ const STORES_DATA = [
     "theme": "food"
   },
   {
-    "name": "No. 186, Leye Rd, Lecheng Village, East District",
-    "region": "未知",
+    "name": "401台中市東區樂業路186號",
+    "region": "台中",
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.1372155",
-    "lon": "120.6973108",
+    "lat": "24.1387408",
+    "lon": "120.6974602",
     "theme": "food"
   },
   {
-    "name": "HoYa Rice",
-    "region": "未知",
+    "name": "合鴨米灶腳《隱藏版美食》礁溪人氣美食｜推薦｜必吃餐廳｜傳統restaurants",
+    "region": "宜蘭",
     "cuisine": "台式",
-    "address": "71a/2 Cape St, Dickson ACT 2602澳洲",
+    "address": "262台灣宜蘭縣礁溪鄉德陽村信義路23號",
     "time": "",
-    "lat": "",
-    "lon": "",
+    "lat": "24.8260925",
+    "lon": "121.770487",
     "theme": "food"
   },
   {
@@ -5166,8 +5176,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.6458153",
-    "lon": "121.2451031",
+    "lat": "",
+    "lon": "",
     "theme": "food"
   },
   {
@@ -5202,12 +5212,12 @@ const STORES_DATA = [
   },
   {
     "name": "臺米菜飯TAIMIRICE",
-    "region": "雲林",
+    "region": "未知",
     "cuisine": "台式",
-    "address": "640台灣雲林縣斗六市社口里府前街45號",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "23.7063177",
-    "lon": "120.5419971",
+    "lat": "23.707693",
+    "lon": "120.5405097",
     "theme": "food"
   },
   {
@@ -5266,8 +5276,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "640台灣雲林縣斗六市四維里公正街23號",
     "time": "",
-    "lat": "23.7094207",
-    "lon": "120.5437034",
+    "lat": "",
+    "lon": "",
     "theme": "food"
   },
   {
@@ -5362,12 +5372,12 @@ const STORES_DATA = [
   },
   {
     "name": "金三益健康茶飲-永華店",
-    "region": "台南",
+    "region": "未知",
     "cuisine": "台式",
-    "address": "702020台灣臺南市南區文華里永華路一段233巷1號",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "22.9881171",
-    "lon": "120.1911425",
+    "lat": "22.9975406",
+    "lon": "120.2075727",
     "theme": "food"
   },
   {
@@ -5772,12 +5782,12 @@ const STORES_DATA = [
   },
   {
     "name": "九湯町拉麵博物館",
-    "region": "未知",
+    "region": "宜蘭",
     "cuisine": "日式",
-    "address": "2 Chome-14-21 Shinyokohama, Kohoku Ward, Yokohama, Kanagawa 222-0033日本",
+    "address": "260台灣宜蘭縣宜蘭市神農里復興路19號",
     "time": "",
-    "lat": "",
-    "lon": "",
+    "lat": "24.7499897",
+    "lon": "121.7552439",
     "theme": "food"
   },
   {
@@ -5796,8 +5806,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "23.984737",
-    "lon": "121.5915222",
+    "lat": "",
+    "lon": "",
     "theme": "food"
   },
   {
@@ -5846,7 +5856,7 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.3691501",
+    "lat": "24.5068066",
     "lon": "120.6816027",
     "theme": "food"
   },
@@ -5902,12 +5912,12 @@ const STORES_DATA = [
   },
   {
     "name": "毛哥溫體牛肉湯",
-    "region": "花蓮",
+    "region": "未知",
     "cuisine": "台式",
-    "address": "970台灣花蓮縣花蓮市民族里公園路2號",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "23.9763381",
-    "lon": "121.6100721",
+    "lat": "23.9809714",
+    "lon": "121.6009557",
     "theme": "food"
   },
   {
@@ -6006,8 +6016,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.2478089",
-    "lon": "121.0153853",
+    "lat": "23.4659837",
+    "lon": "120.4560362",
     "theme": "food"
   },
   {
@@ -6172,12 +6182,12 @@ const STORES_DATA = [
   },
   {
     "name": "戴記扁食",
-    "region": "花蓮",
+    "region": "未知",
     "cuisine": "台式",
-    "address": "970台灣花蓮縣花蓮市主信里中華路120號",
+    "address": "2092 Concourse Dr Ste 1, San Jose, CA 95131",
     "time": "",
-    "lat": "23.9758862",
-    "lon": "121.6056215",
+    "lat": "",
+    "lon": "",
     "theme": "food"
   },
   {
@@ -6254,10 +6264,10 @@ const STORES_DATA = [
     "name": "後壁湖邱家生魚片/旗艦總店/Qiu's Sashimi/屏東美食/屏東必吃/屏東小吃/屏東生魚片/屏東海鮮餐廳",
     "region": "屏東",
     "cuisine": "海鮮",
-    "address": "地址請至導航地圖查看",
+    "address": "946台灣屏東縣恆春鎮大光里大光路79號之66號",
     "time": "",
-    "lat": "21.9453816",
-    "lon": "120.7431055",
+    "lat": "21.9448925",
+    "lon": "120.7437932",
     "theme": "food"
   },
   {
@@ -6366,8 +6376,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "23.1112204",
-    "lon": "120.1953855",
+    "lat": "23.2325169",
+    "lon": "120.1804841",
     "theme": "food"
   },
   {
@@ -6386,8 +6396,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "958台灣臺東縣池上鄉大埔村大埔路39之2號",
     "time": "",
-    "lat": "",
-    "lon": "",
+    "lat": "23.1176101",
+    "lon": "121.2139748",
     "theme": "food"
   },
   {
@@ -6436,8 +6446,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "963005台灣臺東縣太麻里鄉金崙村金崙132號",
     "time": "",
-    "lat": "",
-    "lon": "",
+    "lat": "22.5312127",
+    "lon": "120.9662157",
     "theme": "food"
   },
   {
@@ -6476,8 +6486,8 @@ const STORES_DATA = [
     "cuisine": "台式",
     "address": "701台灣臺南市東區東光里東寧路449號",
     "time": "",
-    "lat": "",
-    "lon": "",
+    "lat": "22.9893919",
+    "lon": "120.2303822",
     "theme": "food"
   },
   {
@@ -6512,12 +6522,12 @@ const STORES_DATA = [
   },
   {
     "name": "Xin Penghu Seafood Restaurant",
-    "region": "台東",
+    "region": "未知",
     "cuisine": "台式",
-    "address": "961台灣臺東縣成功鎮忠智里中山路167號",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "23.1070089",
-    "lon": "121.3816031",
+    "lat": "23.3316658",
+    "lon": "120.4879253",
     "theme": "food"
   },
   {
@@ -6554,7 +6564,7 @@ const STORES_DATA = [
     "name": "Happy Manor",
     "region": "未知",
     "cuisine": "民宿",
-    "address": "551 E Georgia St, Vancouver, BC V6A 1Z8加拿大",
+    "address": "地址請至導航地圖查看",
     "time": "",
     "lat": "",
     "lon": "",
@@ -6782,12 +6792,12 @@ const STORES_DATA = [
   },
   {
     "name": "Lover's Wharf",
-    "region": "未知",
+    "region": "新北",
     "cuisine": "景點",
-    "address": "地址請至導航地圖查看",
+    "address": "251台灣新北市淡水區沙崙里觀海路199號",
     "time": "",
-    "lat": "25.1826512",
-    "lon": "121.4134355",
+    "lat": "25.1830233",
+    "lon": "121.4108016",
     "theme": "play"
   },
   {
@@ -7062,12 +7072,12 @@ const STORES_DATA = [
   },
   {
     "name": "第十七個夏天",
-    "region": "花蓮",
+    "region": "未知",
     "cuisine": "民宿",
-    "address": "974台灣花蓮縣壽豐鄉平和村大學路二段63巷60號",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "23.8970861",
-    "lon": "121.5540856",
+    "lat": "23.8964134",
+    "lon": "121.5540202",
     "theme": "stay"
   },
   {
@@ -7174,7 +7184,7 @@ const STORES_DATA = [
     "name": "Xu Hai Public Parking",
     "region": "未知",
     "cuisine": "景點",
-    "address": "Vietnam Veterans Memorial Hwy, Boardman, OR 97818",
+    "address": "地址請至導航地圖查看",
     "time": "",
     "lat": "",
     "lon": "",
@@ -7214,7 +7224,7 @@ const STORES_DATA = [
     "name": "Tiger Head Mountain Viewing Platform",
     "region": "未知",
     "cuisine": "景點",
-    "address": "地址請至導航地圖查看",
+    "address": "4WGF+67F, Krabi Noi, Mueang Krabi District, Krabi 81000泰國",
     "time": "",
     "lat": "",
     "lon": "",
@@ -7284,7 +7294,7 @@ const STORES_DATA = [
     "name": "Paradise Road",
     "region": "未知",
     "cuisine": "景點",
-    "address": "Paradise Rd, Ashford, WA 98304",
+    "address": "地址請至導航地圖查看",
     "time": "",
     "lat": "",
     "lon": "",
@@ -7302,12 +7312,12 @@ const STORES_DATA = [
   },
   {
     "name": "Tai'an Railway Cultural Park",
-    "region": "未知",
+    "region": "台中",
     "cuisine": "景點",
-    "address": "地址請至導航地圖查看",
+    "address": "舊車路1-24號, 龍井區, 台中市 434",
     "time": "",
-    "lat": "24.2297483",
-    "lon": "120.7169043",
+    "lat": "24.1783852",
+    "lon": "120.533798",
     "theme": "play"
   },
   {
@@ -7366,8 +7376,8 @@ const STORES_DATA = [
     "cuisine": "景點",
     "address": "207台灣新北市萬里區大鵬里加投路83-1號",
     "time": "",
-    "lat": "",
-    "lon": "",
+    "lat": "25.213004",
+    "lon": "121.648313",
     "theme": "play"
   },
   {
@@ -7442,12 +7452,12 @@ const STORES_DATA = [
   },
   {
     "name": "Fengguizui",
-    "region": "台北",
+    "region": "未知",
     "cuisine": "景點",
-    "address": "111台灣臺北市士林區",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "25.1370691",
-    "lon": "121.6027834",
+    "lat": "25.1346358",
+    "lon": "121.6000181",
     "theme": "play"
   },
   {
@@ -7582,12 +7592,12 @@ const STORES_DATA = [
   },
   {
     "name": "Atayal Indigenous Cultural Park",
-    "region": "未知",
+    "region": "苗栗",
     "cuisine": "景點",
-    "address": "地址請至導航地圖查看",
+    "address": "365台灣苗栗縣泰安鄉錦水村46-3號",
     "time": "",
-    "lat": "24.6660607",
-    "lon": "121.2762205",
+    "lat": "24.4683013",
+    "lon": "120.9458201",
     "theme": "play"
   },
   {
@@ -7782,12 +7792,12 @@ const STORES_DATA = [
   },
   {
     "name": "忘憂谷",
-    "region": "基隆",
+    "region": "未知",
     "cuisine": "景點",
-    "address": "202台灣基隆市中正區",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "25.1458024",
-    "lon": "121.7983034",
+    "lat": "25.1458265",
+    "lon": "121.7970333",
     "theme": "play"
   },
   {
@@ -8082,11 +8092,11 @@ const STORES_DATA = [
   },
   {
     "name": "三層坪落羽松",
-    "region": "宜蘭",
+    "region": "未知",
     "cuisine": "景點",
-    "address": "262台灣宜蘭縣礁溪鄉",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.784734",
+    "lat": "24.7847336",
     "lon": "121.67931",
     "theme": "play"
   },
@@ -8126,18 +8136,18 @@ const STORES_DATA = [
     "cuisine": "景點",
     "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "",
-    "lon": "",
+    "lat": "25.0266117",
+    "lon": "121.5438207",
     "theme": "play"
   },
   {
     "name": "Jialun Viewpoint",
     "region": "未知",
     "cuisine": "景點",
-    "address": "4845 US-730, Kennewick, WA 99337",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "",
-    "lon": "",
+    "lat": "22.6160245",
+    "lon": "120.9978799",
     "theme": "play"
   },
   {
@@ -8164,7 +8174,7 @@ const STORES_DATA = [
     "name": "白水湖馬桶駐在所",
     "region": "未知",
     "cuisine": "景點",
-    "address": "513-1 Hatotani, Shirakawa, Ono District, Gifu 501-5629日本",
+    "address": "720-6 Kawamata, Shirakawa, Kamo District, Gifu 509-1105日本",
     "time": "",
     "lat": "",
     "lon": "",
@@ -8222,12 +8232,12 @@ const STORES_DATA = [
   },
   {
     "name": "Caishengui Park",
-    "region": "宜蘭",
+    "region": "未知",
     "cuisine": "景點",
-    "address": "261台灣宜蘭縣頭城鎮和平街52-58號附近",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.8558739",
-    "lon": "121.8233847",
+    "lat": "",
+    "lon": "",
     "theme": "play"
   },
   {
@@ -8282,12 +8292,12 @@ const STORES_DATA = [
   },
   {
     "name": "月牙灣海灘",
-    "region": "台南",
+    "region": "未知",
     "cuisine": "景點",
-    "address": "708台灣臺南市安平區漁光里漁光路",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "22.9801263",
-    "lon": "120.1554057",
+    "lat": "23.5497552",
+    "lon": "120.9054356",
     "theme": "play"
   },
   {
@@ -8334,10 +8344,10 @@ const STORES_DATA = [
     "name": "優質海景下去秘道",
     "region": "台東",
     "cuisine": "景點",
-    "address": "963台灣臺東縣太麻里鄉台9線395.5 公里",
+    "address": "961台灣臺東縣成功鎮信義里都歷路",
     "time": "",
-    "lat": "22.6625274",
-    "lon": "121.028941",
+    "lat": "23.0210227",
+    "lon": "121.3341393",
     "theme": "play"
   },
   {
@@ -8396,8 +8406,8 @@ const STORES_DATA = [
     "cuisine": "景點",
     "address": "950台灣臺東縣臺東市台11乙線",
     "time": "",
-    "lat": "22.7796914",
-    "lon": "121.165074",
+    "lat": "",
+    "lon": "",
     "theme": "play"
   },
   {
@@ -8432,12 +8442,12 @@ const STORES_DATA = [
   },
   {
     "name": "東岳湧泉",
-    "region": "宜蘭",
+    "region": "未知",
     "cuisine": "景點",
-    "address": "272台灣宜蘭縣南澳鄉東岳村272",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "24.5243055",
-    "lon": "121.8310008",
+    "lat": "24.5246756",
+    "lon": "121.8304011",
     "theme": "play"
   },
   {
@@ -8504,10 +8514,10 @@ const STORES_DATA = [
     "name": "蚵仔寮漁港",
     "region": "未知",
     "cuisine": "景點",
-    "address": "台灣",
+    "address": "地址請至導航地圖查看",
     "time": "",
-    "lat": "22.726023",
-    "lon": "120.2527151",
+    "lat": "22.7261199",
+    "lon": "120.25416",
     "theme": "play"
   },
   {
